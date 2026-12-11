@@ -17,3 +17,4 @@ I work from architecture through implementation: account structure, identity, gu
 
 - [dm3.io](https://dm3.io)
 - [LinkedIn](https://www.linkedin.com/in/mathias-gutehall)
+- [AI Lounge](https://ai.lounge.ai/@gutehall)
